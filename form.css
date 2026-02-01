@@ -1,0 +1,135 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Body background */
+body {
+   background: linear-gradient(to bottom, #26196b,#a47247);
+}
+
+/* Marquee Banner */
+/* .marquee {
+    width: 100%;
+    background-color: #3b82f6;
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    font-size: 16px;
+    font-weight: bold;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    animation: slide 15s linear infinite;
+    white-space: nowrap;
+    overflow: hidden;
+} */
+
+/* @keyframes slide {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+} */
+ /* Marquee */
+marquee {
+   background: linear-gradient(to bottom, #49a22d,#a47247);
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    color: #87ceeb;
+}
+
+/* Right Side Floating Section */
+.right-side {
+    width: 600px;
+    background-color: #9590c0;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(97, 41, 41, 0.1);
+    text-align: center;
+}
+
+.right-side h1 {
+    font-size: 32px;
+    color: #1f2937;
+    margin-bottom: 10px;
+}
+
+.right-side p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+/* Forms Section */
+.forms {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    color: #678794;
+}
+
+.form-box {
+    flex: 1;
+    min-width: 250px;
+    background-color: #a7c0d8;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.form-box h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #203451;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ac6363;
+    font-size: 14px;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 12px;
+     background: linear-gradient(to bottom, #261160,#1e7ea3);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-box button:hover {
+   background: linear-gradient(to bottom, #103848,#30aa97);
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+    .forms {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .right-side {
+        width: 90%;
+        padding: 30px;
+    }
+}
